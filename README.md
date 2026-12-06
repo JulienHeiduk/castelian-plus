@@ -1,134 +1,134 @@
 # Castelian+
 
-**Huit nouvelles tours pour *Castelian* (NES, 1991).** Un romhack de fan : même jeu, mêmes commandes,
-mêmes graphismes, mais chaque tour est neuve et repose sur sa propre idée.
+**Eight new towers for *Castelian* (NES, 1991).** A fan-made romhack: same game, same controls, same
+graphics, but every tower is new and built around its own idea.
 
-*Eight brand-new towers for the NES game Castelian (1991). Fan-made romhack distributed as an IPS patch:
-bring your own copy of the game. Documentation is in French.*
+Castelian+ is distributed as an IPS patch: bring your own copy of the game. The Notice, the Walkthrough and
+the reverse-engineering notes are in French.
 
-![Écran titre de Castelian+](docs/images/titre.png)
+![Castelian+ title screen](docs/images/titre.png)
 
-![Les huit tours](docs/images/tours.png)
+![The eight towers](docs/images/tours.png)
 
-## Les huit tours
+## The eight towers
 
-| # | Tour | L'idée |
-|---|------|--------|
-| 1 | La Cage d'ascenseurs | Deux salles par palier, reliées par des portes ; un seul ascenseur sur deux mène plus haut. |
-| 2 | L'Escalier gardé | Une spirale d'escaliers gardée par des boules qui roulent, à sauter. |
-| 3 | Le Labyrinthe des portes | Des salles séparées par des vides ; portes et escaliers, dont certains mènent à des impasses. |
-| 4 | La Horde | 17 rebondisseurs à abattre au tir, trois tirs chacun. |
-| 5 | Le Grand Saut | Aucun ennemi : 35 sauts au-dessus de vides d'une case. |
-| 6 | Les Blocs | Des chemins barrés de piliers à franchir d'un saut. |
-| 7 | Le Puits | Huit anneaux reliés par des ascenseurs ; le bon est souvent de l'autre côté de la tour. |
-| 8 | Le Grand Final | Un étage par mécanique : ascenseurs, boules, rebondisseurs, vides, piliers, porte. |
+| # | Tower | The idea |
+|---|-------|----------|
+| 1 | The Lift Cage (*La Cage d'ascenseurs*) | Two rooms per floor, linked by doors; only every other lift leads higher. |
+| 2 | The Guarded Stairway (*L'Escalier gardé*) | A spiral of stairs guarded by rolling balls you must jump over. |
+| 3 | The Maze of Doors (*Le Labyrinthe des portes*) | Rooms separated by gaps; doors and stairs, some of them leading to dead ends. |
+| 4 | The Horde (*La Horde*) | 17 bouncers to shoot down, three shots each. |
+| 5 | The Great Leap (*Le Grand Saut*) | No enemies: 35 jumps over one-tile gaps. |
+| 6 | The Blocks (*Les Blocs*) | Paths barred by pillars that you clear with a jump. |
+| 7 | The Well (*Le Puits*) | Eight rings linked by lifts; the right one is often on the other side of the tower. |
+| 8 | The Grand Finale (*Le Grand Final*) | One floor per mechanic: lifts, balls, bouncers, gaps, pillars, door. |
 
-Chaque tour a sa porte bonus (Haut + B : +1000 points et un passage secret).
+Every tower has its bonus door (Up + B: +1000 points and a secret passage).
 
-## Jouer
+## Playing
 
-1. **Procurez-vous votre propre copie** de *Castelian (Europe)* au format `.nes` (idéalement en copiant
-   votre cartouche). Ce dépôt ne contient pas le jeu. ROM attendue :
+1. **Get your own copy** of *Castelian (Europe)* as a `.nes` file (ideally by dumping your cartridge). This
+   repository does not contain the game. Expected ROM:
 
    | | |
    |---|---|
-   | Taille | 131 088 octets (en-tête de 16 octets + 128 Ko de programme, mapper 2) |
-   | CRC32 sans l'en-tête | `CF7CA9BD` |
-   | SHA-1 sans l'en-tête | `85abcffdc088e1a7b9af2c7eed0a75d72bb26cb4` |
+   | Size | 131,088 bytes (16-byte header + 128 KB of program, mapper 2) |
+   | CRC32 without header | `CF7CA9BD` |
+   | SHA-1 without header | `85abcffdc088e1a7b9af2c7eed0a75d72bb26cb4` |
 
-2. **Appliquez le patch** [`patch/castelian_plus.ips`](patch/castelian_plus.ips) avec
-   [Floating IPS](https://github.com/Alcaro/Flips), Lunar IPS ou
-   [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) (dans le navigateur). Le patch ne touche pas
-   l'en-tête : il s'applique aussi aux copies dont l'en-tête diffère.
+2. **Apply the patch** [`patch/castelian_plus.ips`](patch/castelian_plus.ips) with
+   [Floating IPS](https://github.com/Alcaro/Flips), Lunar IPS or
+   [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) (in the browser). The patch does not touch
+   the header, so it also applies to copies whose header differs.
 
-3. **Jouez** dans un émulateur NES (Mesen, FCEUX, Nestopia...), en PAL de préférence : c'est une version
-   européenne. L'écran titre affiche « PLUS ». Sur une vraie console, une cartouche flashable lit la ROM patchée.
+3. **Play** in a NES emulator (Mesen, FCEUX, Nestopia...), preferably in PAL mode since this is the European
+   version. The title screen shows "PLUS". On real hardware, a flash cartridge can run the patched ROM.
 
-Résultat attendu : CRC32 sans l'en-tête `660DA559`.
+Expected result: CRC32 without header `660DA559`.
 
 ## Documentation
 
-- [Notice](docs/Castelian_Plus_Notice.pdf) : installation, commandes, règles, éléments des tours, ennemis.
-- [Soluce](docs/Castelian_Plus_Soluce.pdf) : le chemin complet des huit tours, avec plans annotés.
-- [Notes de rétro-ingénierie](docs/NOTES.md) : format des tours, tables du jeu, mesures de jouabilité.
+- [Notice](docs/Castelian_Plus_Notice.pdf) (French): installation, controls, rules, tower elements, enemies.
+- [Walkthrough](docs/Castelian_Plus_Soluce.pdf) (French): the full route through all eight towers, with
+  annotated maps.
+- [Reverse-engineering notes](docs/NOTES.md) (French): tower format, game tables, playability measurements.
 
-## Contenu du dépôt
+## Repository contents
 
 ```
-patch/castelian_plus.ips   le patch à appliquer
-towers/tour1..8.txt        les 8 tours, au format texte (la source du patch)
+patch/castelian_plus.ips   the patch to apply
+towers/tour1..8.txt        the 8 towers, as text (the source of the patch)
 src/
-  castelian_towers.py      l'outil : extraire, vérifier, reconstruire les tours, écrire le patch
-  cage.py ... finale.py    un générateur par tour (tour 1 à 8), qui écrit towers/tourN.txt
-  test_tours.py            tests : chaque tour jouée de bout en bout par un pilote automatique
-  autopilot.py, bench.py, emu.py   pilote automatique, banc d'essai, outils d'émulation
-  dis6502.py, nes_inspect.py       désassembleur 6502 et inspection de ROM
+  castelian_towers.py      the tool: extract, check and rebuild towers, write the patch
+  cage.py ... finale.py    one generator per tower (towers 1 to 8), each writes towers/tourN.txt
+  test_tours.py            tests: each tower played end to end by an autopilot
+  autopilot.py, bench.py, emu.py   autopilot, test bench, emulation helpers
+  dis6502.py, nes_inspect.py       6502 disassembler and ROM inspection
 docs/
   Castelian_Plus_Notice.pdf, Castelian_Plus_Soluce.pdf, NOTES.md
-  src/                     scripts qui fabriquent les plans, les captures et les PDF
+  src/                     scripts that build the maps, screenshots and PDFs
   images/
-rom/                       placez ici votre ROM (castelian.nes) ; ignoré par git
+rom/                       put your ROM here (castelian.nes); ignored by git
 ```
 
-## Reconstruire le patch
+## Rebuilding the patch
 
-Il faut Python 3.10 ou plus.
+Requires Python 3.10 or later.
 
 ```bash
 pip install -r requirements.txt
-cp "chemin/vers/Castelian (Europe).nes" rom/castelian.nes
-make patch        # towers/*.txt -> build/castelian_plus.nes et patch/castelian_plus.ips
-make check        # vérifie les 8 tours sans rien écrire
-make towers       # régénère towers/*.txt depuis les générateurs src/*.py
-make test         # joue chaque tour avec le pilote automatique (émulateur cynes, quelques minutes)
-make docs         # captures, plans annotés, notice et soluce PDF
+cp "path/to/Castelian (Europe).nes" rom/castelian.nes
+make patch        # towers/*.txt -> build/castelian_plus.nes and patch/castelian_plus.ips
+make check        # check the 8 towers without writing anything
+make towers       # regenerate towers/*.txt from the src/*.py generators
+make test         # play each tower with the autopilot (cynes emulator, a few minutes)
+make docs         # screenshots, annotated maps, Notice and Walkthrough PDFs
 ```
 
-Sans `make`, la commande principale est :
+Without `make`, the main command is:
 
 ```bash
 python src/castelian_towers.py build rom/castelian.nes towers build/castelian_plus.nes \
        --ips patch/castelian_plus.ips --titre PLUS
 ```
 
-## Créer ou modifier une tour
+## Creating or editing a tower
 
-Une tour est un fichier texte : quelques paramètres, puis la grille (16 colonnes = un tour complet de la tour,
-le haut du fichier = le haut de la tour). Extrait de `towers/tour2.txt` :
+A tower is a text file: a few parameters, then the grid (16 columns = one full turn around the tower, top of
+the file = top of the tower). The parameter keywords are in French. Excerpt from `towers/tour2.txt`:
 
 ```
-@temps 150          temps limite
-@sortie 1 44        porte de sortie : angle, ligne
-@bonus 5 16         porte bonus (Haut + B)
-@limite 51          limite haute (sortie + 7)
-@passage 12 30      où mène le passage secret
-@volants non        (optionnel) coupe les ennemis volants du jeu dans cette tour
-@ascenseur 14 2     un ascenseur : angle, ligne du pied de sa colonne
+@temps 150          time limit
+@sortie 1 44        exit door: angle, row
+@bonus 5 16         bonus door (Up + B)
+@limite 51          upper limit (exit + 7)
+@passage 12 30      where the secret passage leads
+@volants non        (optional) disables the game's flying enemies in this tower
+@ascenseur 14 2     a lift: angle, row of the foot of its column
 ```
 
-Principaux codes de la grille : `81` sol, `83` porte, `80` colonne d'ascenseur, `FF` bloc (sous un `81`),
-`91` sol qui s'effondre, `B1` sol glissant, `10`/`60` boules, `30` rebondisseur, `40`/`50` monte-et-descend.
-Toutes les règles mesurées (hauteur libre de 4 cases au-dessus d'un sol, saut d'une seule case de vide,
-piliers de 2 de haut, ascenseurs...) sont dans [docs/NOTES.md](docs/NOTES.md).
+Main grid codes: `81` floor, `83` door, `80` lift column, `FF` block (under an `81`), `91` crumbling floor,
+`B1` slippery floor, `10`/`60` balls, `30` bouncer, `40`/`50` up-and-down enemy. All the measured rules
+(4 tiles of headroom above a floor, jumps over a single-tile gap only, pillars 2 tiles high, lifts...) are in
+[docs/NOTES.md](docs/NOTES.md).
 
-Puis `make check` et `make patch`. L'outil refuse une tour incohérente (sortie qui n'est pas une porte,
-ascenseur sans colonne, trop d'entrées dans une liste...).
+Then run `make check` and `make patch`. The tool rejects an inconsistent tower (an exit that is not a door,
+a lift without a column, too many entries in a list...).
 
-## Comment ça marche
+## How it works
 
-Les tours du jeu d'origine sont des grilles de 16 × 256 octets rangées dans les banks 0 à 2 de la ROM ;
-leurs paramètres (temps, sortie, porte bonus, listes d'ascenseurs...) sont dans des tables de la bank 5.
-Le patch remplace ces données, écrit « PLUS » dans l'écran titre et ajoute une petite routine en bank fixe
-pour couper les ennemis volants dans les tours 5 à 8. Le détail est dans [docs/NOTES.md](docs/NOTES.md).
+The original game's towers are 16 × 256-byte grids stored in banks 0 to 2 of the ROM; their parameters (time,
+exit, bonus door, lift lists...) live in tables in bank 5. The patch replaces this data, writes "PLUS" on the
+title screen and adds a small routine in the fixed bank to disable flying enemies in towers 5 to 8. Details are
+in [docs/NOTES.md](docs/NOTES.md).
 
-## Mentions légales
+## Legal
 
-*Castelian* © 1991 Rollogame Ltd et The Sales Curve Ltd, sous licence Hewson Consultants. Castelian+ est un
-projet de fan, gratuit et non officiel, sans lien avec les ayants droit. Ce dépôt ne contient aucune ROM et
-n'en distribuera pas : le patch ne fonctionne qu'avec une copie que vous possédez. Ne partagez pas de ROM,
-patchée ou non.
+*Castelian* © 1991 Rollogame Ltd and The Sales Curve Ltd, licensed by Hewson Consultants. Castelian+ is a free,
+unofficial fan project with no connection to the rights holders. This repository contains no ROM and will not
+distribute one: the patch only works with a copy you own. Do not share ROMs, patched or not.
 
-## Licence
+## License
 
-Le code, les tours et la documentation de Castelian+ sont sous licence MIT (voir [LICENSE](LICENSE)).
-Cette licence ne couvre pas le jeu *Castelian* lui-même.
+The Castelian+ code, towers and documentation are released under the MIT license (see [LICENSE](LICENSE)).
+This license does not cover the game *Castelian* itself.
