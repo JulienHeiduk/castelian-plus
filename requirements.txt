@@ -1,0 +1,7 @@
+# Outil de patch : bibliothèque standard uniquement.
+# Tests, captures et documentation :
+cynes>=0.1
+numpy
+pillow
+matplotlib
+reportlab

@@ -1,0 +1,14 @@
+# Jamais de ROM dans le dépôt
+*.nes
+*.NES
+*.zip
+*.7z
+rom/*
+!rom/.gitkeep
+
+# Fichiers produits
+build/
+docs/src/build/
+*.state
+__pycache__/
+*.pyc
